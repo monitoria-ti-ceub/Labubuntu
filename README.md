@@ -1,16 +1,16 @@
-# 🐧 LABUBUNTU - Micro Kernel x86_64
+#  LABUBUNTU - Micro Kernel x86_64
 
 Um kernel didático completo em **Rust**, com componentes em **x86_64 Assembly** e **C**. Projeto educacional para aprender arquitetura de kernels modernos.
 
 ## Características
 
-✅ **Arquitetura**: x86_64 64-bit
-✅ **Linguagem Principal**: Rust
-✅ **Bootloader**: Multiboot2 compliant
-✅ **Gerenciamento**: Memória, Processos, Interrupts
-✅ **Drivers**: Timer (PIT), Interrupt Controller (PIC)
-✅ **Sistema de Arquivos**: RAMDisk simples
-✅ **Syscalls**: Interface base
+**Arquitetura**: x86_64 64-bit
+**Linguagem Principal**: Rust
+**Bootloader**: Multiboot2 compliant
+**Gerenciamento**: Memória, Processos, Interrupts
+**Drivers**: Timer (PIT), Interrupt Controller (PIC)
+**Sistema de Arquivos**: RAMDisk simples
+**Syscalls**: Interface base
 
 ## Estrutura do Projeto
 
@@ -102,42 +102,42 @@ make iso
 
 ## Componentes Implementados
 
-### 1. **Boot & Initialization** ✅
+### 1. **Boot & Initialization** 
 - Multiboot2 bootloader
 - Long mode (64-bit) setup
 - GDT (Global Descriptor Table)
 - IDT (Interrupt Descriptor Table)
 - Basic exception handlers
 
-### 2. **Memory Management** ✅
+### 2. **Memory Management** 
 - Kernel heap (256KB)
 - Virtual memory paging (basic)
 - Bump allocator
 - Page frame allocator
 
-### 3. **Process Management** ✅
+### 3. **Process Management** 
 - Process table (256 processes max)
 - Process states (Ready, Running, Blocked, Terminated)
 - Process context switching
 - Round-Robin scheduler (basic)
 
-### 4. **Interrupt Handling** ✅
+### 4. **Interrupt Handling** 
 - Exception handlers (Breakpoint, GPF, Page Fault)
 - Interrupt controller setup
 - Timer interrupt (PIT)
 - Keyboard interrupt (basic)
 
-### 5. **Device Drivers** ✅
+### 5. **Device Drivers** 
 - Serial UART (16550 compatible)
 - Programmable Interval Timer (PIT 8254)
 - Programmable Interrupt Controller (PIC 8259)
 
-### 6. **System Calls** ✅
+### 6. **System Calls** 
 - Syscall dispatcher
 - Basic syscalls: write, exit, getpid
 - x86_64 AMD64 ABI compliant
 
-### 7. **File System** ✅
+### 7. **File System** 
 - Simple RAM disk filesystem
 - Inode structures
 - Basic file operations (create, read, write)
@@ -180,7 +180,7 @@ make docs      # Generate docs
 
 ## Roadmap
 
-### Phase 1 (✅ Done)
+### Phase 1 (Done)
 - [x] Basic bootloader
 - [x] GDT/IDT setup
 - [x] Memory management basics
@@ -260,4 +260,4 @@ MIT License - Veja LICENSE para detalhes
 
 ---
 
-**Building the future of open-source kernels! 🚀**
+**Building the future of open-source kernels! **

@@ -2,7 +2,7 @@
 
 **Version:** 0.1.0  
 **Date:** 2025-03-06  
-**Status:** 🚀 Ready for Development
+**Status:** Ready for Development
 
 ## 📦 What Has Been Created
 
@@ -20,7 +20,7 @@ A complete **educational microkernel operating system** for x86_64 architecture,
 
 ---
 
-## 📁 Directory Structure
+## Directory Structure
 
 ```
 labubuntu/
@@ -102,23 +102,23 @@ labubuntu/
 
 ---
 
-## 🏗️ Core Components Implemented
+##  Core Components Implemented
 
-### 1. **Boot & Initialization** ✅
+### 1. **Boot & Initialization** 
 - Multiboot2 bootloader
 - Long mode (64-bit) setup
 - GDT initialization (5 descriptors)
 - IDT initialization with exception handlers
 - Serial console setup
 
-### 2. **Memory Management** ✅
+### 2. **Memory Management** 
 - Virtual address space (48-bit)
 - Kernel heap (256KB)
 - Bump allocator
 - Page allocator framework
 - Memory layout definitions
 
-### 3. **Process Management** ✅
+### 3. **Process Management** 
 - Process table (256 processes)
 - Process states
 - Process control blocks
@@ -126,7 +126,7 @@ labubuntu/
 - Round-robin scheduler
 - Task manager
 
-### 4. **Interrupt & Exception Handling** ✅
+### 4. **Interrupt & Exception Handling** 
 - 32 exception handlers setup
 - Interrupt controller (PIC 8259)
 - Timer interrupt (PIT 8254)
@@ -137,13 +137,13 @@ labubuntu/
   - General Protection Fault
   - Page Fault
 
-### 5. **I/O & Drivers** ✅
+### 5. **I/O & Drivers** 
 - Serial UART driver (16550 compatible)
 - Programmable Interval Timer (PIT 8254)
 - Programmable Interrupt Controller (PIC 8259)
 - Basic console output
 
-### 6. **System Calls** ✅
+### 6. **System Calls** 
 - Syscall dispatcher
 - System call table (100+ numbers defined)
 - Implemented syscalls:
@@ -151,7 +151,7 @@ labubuntu/
   - `exit()` - terminate process
   - `getpid()` - get process ID
 
-### 7. **File System** ✅
+### 7. **File System** 
 - Simple RAMDisk filesystem
 - Inode structures
 - File creation capability
@@ -159,7 +159,7 @@ labubuntu/
 
 ---
 
-## 🚀 Quick Start
+## Quick Start
 
 ### Build
 ```bash
@@ -182,7 +182,7 @@ gdb target/x86_64-unknown-none/release/kernel
 
 ---
 
-## 📚 Documentation
+##  Documentation
 
 | File | Purpose |
 |------|---------|
@@ -194,7 +194,7 @@ gdb target/x86_64-unknown-none/release/kernel
 
 ---
 
-## 🛠️ Build System
+##  Build System
 
 ### Makefile Targets
 
@@ -219,7 +219,7 @@ make iso       # Create bootable ISO
 
 ---
 
-## 📊 Technical Details
+## Technical Details
 
 ### Architecture: x86_64
 - **CPU Mode:** Long Mode (64-bit)
@@ -245,7 +245,7 @@ make iso       # Create bootable ISO
 
 ---
 
-## 🔧 Development Tools Required
+## Development Tools Required
 
 - **Rust** 1.70+ (nightly-2024 recommended)
 - **QEMU** for emulation
@@ -255,7 +255,7 @@ make iso       # Create bootable ISO
 
 ---
 
-## 📈 Next Steps
+## Next Steps
 
 ### For Learning
 1. Read [QUICKSTART.md](QUICKSTART.md)
@@ -280,7 +280,7 @@ make iso       # Create bootable ISO
 
 ---
 
-## 📋 File Legend
+## File Legend
 
 | Type | Files | Purpose |
 |------|-------|---------|
@@ -294,7 +294,7 @@ make iso       # Create bootable ISO
 
 ---
 
-## 🎯 Key Achievements
+## Key Achievements
 
 ✅ **Bootable kernel** - Runs on x86_64  
 ✅ **Pure Rust core** - Safe kernel coding  
@@ -307,7 +307,7 @@ make iso       # Create bootable ISO
 
 ---
 
-## 📞 Support & Resources
+## Support & Resources
 
 - **OS Development:** [OSDev Wiki](https://wiki.osdev.org/)
 - **Rust:** [Rust Book](https://doc.rust-lang.org/book/)
@@ -316,7 +316,7 @@ make iso       # Create bootable ISO
 
 ---
 
-## 📜 License
+## License
 
 **MIT License** - See LICENSE file
 
@@ -324,7 +324,7 @@ Free to use, modify, and distribute for educational and commercial purposes.
 
 ---
 
-## 🙏 Credits
+## Credits
 
 **LABUBUNTU Kernel Project**  
 *Building the future of open-source kernels*
@@ -335,7 +335,7 @@ Created as an educational resource for understanding modern operating system des
 
 **Last Updated:** 2025-03-06  
 **Version:** 0.1.0 - Initial Release  
-**Status:** ✅ Ready for Development
+**Status:** Ready for Development
 
 ---
 
@@ -360,4 +360,4 @@ make clean        # Clean build dir
 make docs         # Generated documentation
 ```
 
-**Happy kernel development! 🚀**
+**Happy kernel development! **

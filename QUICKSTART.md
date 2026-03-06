@@ -1,6 +1,6 @@
 # Quick Start Guide - LABUBUNTU Kernel
 
-## ⚡ 5-Minute Setup
+## 5-Minute Setup
 
 ### Prerequisites
 ```bash
@@ -48,7 +48,7 @@ Expected output:
 [*] Kernel running...
 ```
 
-## 🔧 Basic Commands
+## Basic Commands
 
 ```bash
 # Build only (don't run)

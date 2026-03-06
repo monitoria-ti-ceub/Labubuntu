@@ -1,6 +1,6 @@
 # LABUBUNTU - Feature Roadmap
 
-## ✅ Completed (v0.1.0)
+## Completed (v0.1.0)
 
 ### Core Infrastructure
 - [x] Multiboot2 bootloader
@@ -84,7 +84,7 @@
 
 ---
 
-## 🔮 Phase 3 (v0.3.0) - Future
+## Phase 3 (v0.3.0) - Future
 
 ### Advanced Memory
 - [ ] Demand paging
@@ -122,7 +122,7 @@
 
 ---
 
-## 🌟 Phase 4 (v0.4.0+) - Advanced Features
+## Phase 4 (v0.4.0+) - Advanced Features
 
 ### Networking (Optional)
 - [ ] Ethernet driver
@@ -160,24 +160,24 @@
 
 ---
 
-## 📋 Feature Matrix
+## Feature Matrix
 
 | Feature | Phase | Status | Priority |
 |---------|-------|--------|----------|
-| GDT/IDT | 1 | ✅ Done | Critical |
-| Serial Console | 1 | ✅ Done | Critical |
-| Process Table | 1 | ✅ Done | Critical |
-| Paging | 2 | 🔄 In Progress | Critical |
-| User Mode | 2 | 🔄 In Progress | High |
-| File System | 2 | 🔄 In Progress | High |
-| fork/exec | 2 | 📋 Planned | High |
-| Signals | 2 | 📋 Planned | Medium |
-| Multi-Core | 3 | 📋 Planned | Medium |
-| Networking | 4 | 📋 Planned | Low |
+| GDT/IDT | 1 | Done | Critical |
+| Serial Console | 1 | Done | Critical |
+| Process Table | 1 |  Done | Critical |
+| Paging | 2 | In Progress | Critical |
+| User Mode | 2 | In Progress | High |
+| File System | 2 |  In Progress | High |
+| fork/exec | 2 | Planned | High |
+| Signals | 2 | Planned | Medium |
+| Multi-Core | 3 | Planned | Medium |
+| Networking | 4 | Planned | Low |
 
 ---
 
-## 🎯 Development Priorities
+## Development Priorities
 
 ### Short term (Next release)
 1. Full paging implementation
@@ -199,7 +199,7 @@
 
 ---
 
-## 🤝 Contributing
+## Contributing
 
 Want to help? Here's how to contribute:
 
@@ -219,7 +219,7 @@ Want to help? Here's how to contribute:
 
 ---
 
-## 📊 Completion Status
+## Completion Status
 
 ```
 v0.1.0: ████████░░ 80% (Core)

@@ -379,4 +379,4 @@ Run with: `cargo test --target x86_64-unknown-none`
 
 ---
 
-**Happy kernel hacking! 🚀**
+**Happy kernel hacking! **
