@@ -1,0 +1,19 @@
+# Build Configuration for LABUBUNTU Kernel
+
+[build]
+target = "x86_64-unknown-none"
+jobs = 4
+
+[target.x86_64-unknown-none]
+runner = "qemu-system-x86_64 -kernel"
+rustflags = [
+    "-C", "link-arg=-Tbootloader/kernel.ld",
+    "-C", "relocation-model=static",
+    "-C", "code-model=kernel",
+    "-C", "target-feature=+crt-static",
+]
+
+[alias]
+kbuild = "build --release --target x86_64-unknown-none"
+krun = "run --release --target x86_64-unknown-none"
+kdoc = "doc --no-deps --target x86_64-unknown-none --open"

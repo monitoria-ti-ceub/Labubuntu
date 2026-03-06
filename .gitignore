@@ -1,0 +1,47 @@
+# Build artifacts
+/target/
+/dist/
+*.o
+*.a
+*.so
+*.elf
+*.bin
+*.iso
+
+# Rust
+Cargo.lock
+**/*.rs.bk
+*.pdb
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# OS
+Desktop.ini
+Thumbs.db
+
+# Debugging
+*.gdb
+.gdbinit
+core
+vgcore.*
+
+# Generated files
+*.pyc
+__pycache__/
+.env
+.env.local
+
+# Documentation
+/doc/
+docs/_build/
+
+# QEMU artifacts
+*.qcow2
+*.raw
+monitor.sock

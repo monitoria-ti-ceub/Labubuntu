@@ -1,0 +1,35 @@
+[package]
+name = "labubuntu"
+version = "0.1.0"
+edition = "2021"
+authors = ["LABUBUNTU Kernel Team"]
+description = "Educational x86_64 microkernel in Rust"
+repository = "https://github.com/labubuntu/kernel"
+license = "MIT"
+
+[dependencies]
+x86_64 = { version = "0.15", features = ["instructions"] }
+uart_16550 = "0.3"
+volatile = "0.5"
+spin = "0.9"
+lazy_static = { version = "1.4", features = ["spin_no_std"] }
+xmas-elf = "0.9"
+
+[[bin]]
+name = "kernel"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
+strip = false
+debug = true
+
+[profile.dev]
+opt-level = 0
+
+[package.metadata]
+authors = "LABUBUNTU Kernel Team"
+description = "Educational microkernel project for learning OS internals"
+keywords = ["kernel", "os", "microkernel", "x86_64", "educational"]
